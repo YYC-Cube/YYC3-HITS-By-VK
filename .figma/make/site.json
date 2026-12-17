@@ -1,0 +1,11 @@
+{
+  "title": "HITS , DIFF",
+  "description": "Edit videos for free with essential AI-powered tools for cutting, enhancing, and creating polished content, all in one easy-to-use workspace.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
