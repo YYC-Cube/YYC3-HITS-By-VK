@@ -22,6 +22,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-59%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 YYC3-HITS-By-VK——浏览器端音乐视频剪辑工作台：三轨时间线（视频 / 文字 / 音频）、调色滤镜、淡入淡出与播放预览，基于 React 19 + Vite 8（Figma Make 导出工程），由 **YYC³ Team** · YYC³ (YanYuCloudCube™) 开发。
 
