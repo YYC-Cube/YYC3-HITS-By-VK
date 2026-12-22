@@ -20,3 +20,4 @@ vite.config.*.timestamp-*
 /.plugins/
 /.opencode-skills/
 .DS_Store
+coverage/
