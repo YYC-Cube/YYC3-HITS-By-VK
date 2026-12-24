@@ -1,11 +1,15 @@
 {
-  "title": "HITS , DIFF",
-  "description": "Edit videos for free with essential AI-powered tools for cutting, enhancing, and creating polished content, all in one easy-to-use workspace.",
+  "title": "HITS DIFFERENT · YYC³ 音乐视频剪辑工作台",
+  "description": "免费在线视频剪辑与 AI 增强工具，支持剪辑、调色与成品导出。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
