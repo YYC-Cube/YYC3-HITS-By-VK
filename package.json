@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "packageManager": "pnpm@10.27.0",
+  "keywords": ["yyc3-hits-by-vk", "ai-family", "charts", "coverage-gated", "hits", "music", "music-app", "player", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "test": "vitest run",
     "dev": "vite",
